@@ -224,6 +224,7 @@
       el.textContent = '0';
       gsap.to(o, { v: end, duration: 1.8, ease: 'power2.out', onUpdate: function () { el.textContent = Math.round(o.v); }, scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
     });
+    batchReveal('.offer', { y: 44, stagger: .14, start: 'top 88%' });
     batchReveal('.stat', { y: 28 });
     batchReveal('.pillar', { y: 36, inner: true, stagger: .04, start: 'top 90%' });
 
