@@ -227,6 +227,8 @@
     batchReveal('.offer', { y: 44, stagger: .14, start: 'top 88%' });
     batchReveal('.stat', { y: 28 });
     batchReveal('.pillar', { y: 36, inner: true, stagger: .04, start: 'top 90%' });
+    batchReveal('.cap-copy', { y: 40, start: 'top 86%' });
+    batchReveal('.cap-vis', { y: 50, start: 'top 90%' });
 
     /* security: ticks draw */
     var checks = gsap.utils.toArray('.checks li');

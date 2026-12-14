@@ -159,7 +159,7 @@
         </header>
 
         <dl class="stats">
-          <div class="stat"><dt><span data-count="100">100</span>+</dt><dd data-i18n="plat.st1">connectors</dd></div>
+          <div class="stat"><dt><span data-count="25">25</span></dt><dd data-i18n="plat.st1">connectors</dd></div>
           <div class="stat"><dt><span data-count="15">15</span></dt><dd data-i18n="plat.st2">modules</dd></div>
           <div class="stat"><dt><span data-count="4">4</span></dt><dd data-i18n="plat.st3">ways to deploy</dd></div>
           <div class="stat"><dt><span data-count="2">2</span></dt><dd data-i18n="plat.st4">OCR languages</dd></div>
@@ -167,16 +167,128 @@
 
         <div class="pillars">
           <article class="pillar"><span class="pillar-n">01</span><h3 data-i18n="plat.p1.t">Company Digital Twin</h3><p data-i18n="plat.p1.b">A live, connected model of your customers, assets, documents and processes.</p></article>
-          <article class="pillar"><span class="pillar-n">02</span><h3 data-i18n="plat.p2.t">100+ connectors</h3><p data-i18n="plat.p2.b">Databases, ERP, CRM, email, files and cloud tools, read and written with your existing permissions.</p></article>
-          <article class="pillar"><span class="pillar-n">03</span><h3 data-i18n="plat.p3.t">Enterprise ontology</h3><p data-i18n="plat.p3.b">A shared vocabulary for your business, so every system and agent means the same thing by “customer” or “order”.</p></article>
+          <article class="pillar"><span class="pillar-n">02</span><h3 data-i18n="plat.p2.t">25 targeted connectors</h3><p data-i18n="plat.p2.b">Slack, Gmail, HubSpot, Jira, GitHub, Notion, Stripe, PostgreSQL and more, with clear read and action tools and your existing permissions.</p></article>
+          <article class="pillar"><span class="pillar-n">03</span><h3 data-i18n="plat.p3.t">Enterprise ontology</h3><p data-i18n="plat.p3.b">A business glossary and entity catalog, so every system and agent means the same thing by “customer” or “deal”, and one customer across five tools is one node.</p></article>
           <article class="pillar"><span class="pillar-n">04</span><h3 data-i18n="plat.p4.t">AI model gateway</h3><p data-i18n="plat.p4.b">Bring your own LLM or use the local model that comes with the platform. Switch models without rebuilding anything.</p></article>
           <article class="pillar"><span class="pillar-n">05</span><h3 data-i18n="plat.p5.t">Autonomous agents</h3><p data-i18n="plat.p5.b">Sandboxed agents that carry out multi-step tasks across your systems, within permissions you define.</p></article>
           <article class="pillar"><span class="pillar-n">06</span><h3 data-i18n="plat.p6.t">Workflow automation</h3><p data-i18n="plat.p6.b">Workflows that start on events, call agents and systems, and pause for human approval where it matters.</p></article>
           <article class="pillar"><span class="pillar-n">07</span><h3 data-i18n="plat.p7.t">Predictive and causal intelligence</h3><p data-i18n="plat.p7.b">Forecasts and cause-and-effect analysis on your own data, to see what is likely to happen and why.</p></article>
           <article class="pillar"><span class="pillar-n">08</span><h3 data-i18n="plat.p8.t">Documents, OCR and multimodal</h3><p data-i18n="plat.p8.b">Read PDFs, scans, images and emails in Greek and English and turn them into structured data.</p></article>
-          <article class="pillar"><span class="pillar-n">09</span><h3 data-i18n="plat.p9.t">Security and governance</h3><p data-i18n="plat.p9.b">Access control, audit trails and policy controls across every module and agent.</p></article>
+          <article class="pillar"><span class="pillar-n">09</span><h3 data-i18n="plat.p9.t">Security and governance</h3><p data-i18n="plat.p9.b">Access checked before data reaches the AI, human approval for outside actions and a full audit trail across every module and agent.</p></article>
         </div>
         <p class="also" data-reveal data-i18n="plat.also">Also included: observability for every agent and workflow, plus APIs and SDKs for developers.</p>
+      </div>
+    </section>
+
+    <!-- INTELLIGENCE: how UCIP structures, delivers and guards knowledge -->
+    <section class="intel" id="intelligence">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-i18n="ctx.eyebrow">Why the AI can be trusted</p>
+          <h2 class="display md" data-split data-i18n="ctx.title">AI that knows your business and <em>stays in bounds</em>.</h2>
+          <p class="lede" data-reveal data-i18n="ctx.lede">Connecting a model to your data is the easy part. UCIP structures the knowledge first, controls what the AI can see and do, and keeps a person in charge of anything that leaves the building.</p>
+        </header>
+
+        <article class="cap">
+          <div class="cap-copy">
+            <p class="cap-n"><span>01</span><i data-i18n="ctx.1.tag">Context, Identity & Business Map</i></p>
+            <h3 data-i18n="ctx.1.t">Clean knowledge structuring</h3>
+            <p class="cap-lead" data-i18n="ctx.1.b">Before the AI reads anything, UCIP builds a map of your business, so it does not guess what a word or a name means.</p>
+            <ul class="cap-points">
+              <li data-i18n="ctx.1.l1">Entity catalog and business glossary: people, customers, projects, deals, tickets, documents and systems, with your own company terms defined.</li>
+              <li data-i18n="ctx.1.l2">Entity resolution: the same person or customer in Slack, email, GitHub, Jira and the CRM becomes one node.</li>
+              <li data-i18n="ctx.1.l3">Source-of-truth rules: deal value and stage from the CRM or finance system, technical progress from Jira and GitHub, informal agreements from Slack and email.</li>
+              <li data-i18n="ctx.1.l4">Provenance and freshness on every fact: source, timestamp, link to the original, sensitivity. Conflicts between sources are shown, not merged.</li>
+            </ul>
+          </div>
+          <div class="cap-vis" aria-hidden="true">
+            <p class="vlabel" data-i18n="ctx.1.v1">Entities</p>
+            <ul class="vchips"><li data-i18n="ctx.1.e1">Person</li><li data-i18n="ctx.1.e2">Company</li><li data-i18n="ctx.1.e3">Project</li><li data-i18n="ctx.1.e4">Deal</li><li data-i18n="ctx.1.e5">Ticket</li><li data-i18n="ctx.1.e6">Document</li><li data-i18n="ctx.1.e7">System</li></ul>
+            <p class="vlabel" data-i18n="ctx.1.v2">Source of truth</p>
+            <ul class="vrows"><li><span data-i18n="ctx.1.s1">Deal value and stage</span><b>CRM / Finance</b></li><li><span data-i18n="ctx.1.s2">Technical progress</span><b>Jira / GitHub</b></li><li><span data-i18n="ctx.1.s3">Informal agreements</span><b>Slack / Email</b></li></ul>
+          </div>
+        </article>
+
+        <article class="cap">
+          <div class="cap-copy">
+            <p class="cap-n"><span>02</span></p>
+            <h3 data-i18n="ctx.2.t">Delivering information to the AI</h3>
+            <p class="cap-lead" data-i18n="ctx.2.b">The AI gets structured context packets, not loose chunks of text, and only what its user is allowed to see.</p>
+            <ul class="cap-points">
+              <li data-i18n="ctx.2.l1">Context packets carry the facts with their sources and dates, instead of unlabelled snippets.</li>
+              <li data-i18n="ctx.2.l2">Access is checked before retrieval, at the tool level, not inside the prompt. Finance, payroll, legal and private channels are never returned.</li>
+              <li data-i18n="ctx.2.l3">Fewer hallucinations: answers are sourced and dated, and the system says plainly when it has no answer or the scope does not allow one.</li>
+            </ul>
+          </div>
+          <div class="cap-vis" aria-hidden="true">
+            <p class="vlabel" data-i18n="ctx.2.v1">Context packet</p>
+            <pre class="vcode">entity    Acme Ltd (customer)
+stage     Negotiation
+source    CRM
+updated   2h ago
+link      crm/deals/4821
+conflict  Slack says "signed"</pre>
+            <p class="vlabel" data-i18n="ctx.2.v2">Withheld before retrieval</p>
+            <ul class="vchips vchips-no"><li>payroll</li><li>finance</li><li>legal</li><li>private channels</li></ul>
+          </div>
+        </article>
+
+        <article class="cap cap-wide">
+          <div class="cap-copy">
+            <p class="cap-n"><span>03</span></p>
+            <h3 data-i18n="ctx.3.t">25 targeted connectors</h3>
+            <p class="cap-lead" data-i18n="ctx.3.b">The tools companies actually run, in seven groups.</p>
+            <ul class="cap-points">
+              <li data-i18n="ctx.3.l1">Each connector exposes clear read and action tools. Nothing hands the AI your whole system.</li>
+              <li data-i18n="ctx.3.l2">Databases are reached through controlled queries: read-only or limited to a defined scope.</li>
+            </ul>
+          </div>
+          <div class="cap-vis conn" aria-hidden="true">
+                <div class="conn-g"><h4 data-i18n="ctx.3.g1">Communication</h4><ul><li>Slack</li><li>Microsoft Teams</li><li>Gmail</li><li>Outlook / Exchange</li><li>Google Calendar</li><li>Outlook Calendar</li></ul></div>
+                <div class="conn-g"><h4 data-i18n="ctx.3.g2">CRM</h4><ul><li>HubSpot</li><li>Pipedrive</li><li>Salesforce</li></ul></div>
+                <div class="conn-g"><h4 data-i18n="ctx.3.g3">Work and code</h4><ul><li>Jira</li><li>Linear</li><li>Asana</li><li>GitHub</li><li>GitLab</li></ul></div>
+                <div class="conn-g"><h4 data-i18n="ctx.3.g4">Documents</h4><ul><li>Notion</li><li>Google Drive</li><li>Confluence</li><li>SharePoint / OneDrive</li></ul></div>
+                <div class="conn-g"><h4 data-i18n="ctx.3.g5">Finance</h4><ul><li>Stripe</li><li>QuickBooks</li><li>Xero</li></ul></div>
+                <div class="conn-g"><h4 data-i18n="ctx.3.g6">Databases</h4><ul><li>PostgreSQL</li><li>MySQL</li></ul></div>
+                <div class="conn-g"><h4 data-i18n="ctx.3.g7">Support</h4><ul><li>Intercom</li><li>Zendesk</li></ul></div>
+          </div>
+        </article>
+
+        <article class="cap">
+          <div class="cap-copy">
+            <p class="cap-n"><span>04</span></p>
+            <h3 data-i18n="ctx.4.t">MCP and agent-to-agent bridge</h3>
+            <p class="cap-lead" data-i18n="ctx.4.b">Other AI tools and other companies' agents can ask UCIP for information through standard interfaces, without ever seeing inside your systems.</p>
+            <ul class="cap-points">
+              <li data-i18n="ctx.4.l1">MCP-compatible tools with schemas, limits and permissions.</li>
+              <li data-i18n="ctx.4.l2">Agent-to-agent requests are scoped and carry the sender's identity. The answering agent hides internal comments, costs and internal names, and replies with source and timestamp.</li>
+              <li data-i18n="ctx.4.l3">A full audit log: who called whom, what was asked, what data was returned, which rule applied and whether a person approved.</li>
+            </ul>
+          </div>
+          <div class="cap-vis" aria-hidden="true">
+            <p class="vlabel" data-i18n="ctx.4.v1">Tools</p>
+            <ul class="vtools"><li>get_entity_overview</li><li>query_deliverable_status</li><li>check_schedule_impact</li><li>propose_update</li></ul>
+            <p class="vlabel" data-i18n="ctx.4.v2">Audit log</p>
+            <pre class="vcode">caller   partner-agent
+tool     get_entity_overview
+rule     external-scope
+returned source + timestamp
+approved n/a (read)</pre>
+          </div>
+        </article>
+
+        <article class="cap">
+          <div class="cap-copy">
+            <p class="cap-n"><span>05</span></p>
+            <h3 data-i18n="ctx.5.t">Guardrails and human approvals</h3>
+            <p class="cap-lead" data-i18n="ctx.5.b">The AI reads freely inside its scope. Anything that acts on the outside world waits for a person.</p>
+          </div>
+          <ol class="cap-vis ladder">
+            <li><span class="rung-n">1</span><div><h4 data-i18n="ctx.5.r1.t">Runs automatically</h4><p data-i18n="ctx.5.r1.b">Safe reads and scoped queries.</p></div></li>
+            <li><span class="rung-n">2</span><div><h4 data-i18n="ctx.5.r2.t">Drafted first</h4><p data-i18n="ctx.5.r2.b">Proposals and dry runs show what would change.</p></div></li>
+            <li class="gate"><span class="rung-n">3</span><div><h4 data-i18n="ctx.5.r3.t">Needs approval</h4><p data-i18n="ctx.5.r3.b">Sending messages or email, changing CRM, finance or ticket data, and agent-to-agent commitments stay in Pending Approval until a person confirms.</p></div></li>
+          </ol>
+        </article>
       </div>
     </section>
 
