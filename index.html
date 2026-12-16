@@ -294,6 +294,46 @@ logged   yes (audit trail)</pre>
       </div>
     </section>
 
+    <section class="demo" id="demo">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-i18n="demo.eyebrow">Try it</p>
+          <h2 class="display md" data-split data-i18n="demo.title">Try the tools on a <em>sample company</em>.</h2>
+          <p class="lede" data-reveal data-i18n="demo.lede">Northwind Demo is a made-up company with a CRM, billing, a tracker, a wiki and chat connected. Pick who is asking, then pick a question. The answers are the real output of three UCIP tools, captured from a demo tenant.</p>
+        </header>
+
+        <div class="demo-shell" data-reveal>
+          <div class="demo-side">
+            <p class="demo-label" id="demo-who" data-i18n="demo.who">Asking as</p>
+            <div class="demo-who" role="group" aria-labelledby="demo-who">
+              <button type="button" class="demo-chip" data-persona="sales" aria-pressed="true" data-i18n="demo.p.sales">Dana, sales</button>
+              <button type="button" class="demo-chip" data-persona="admin" aria-pressed="false" data-i18n="demo.p.admin">Admin</button>
+            </div>
+            <p class="demo-hint" id="demo-persona-note"></p>
+
+            <p class="demo-label" id="demo-ask" data-i18n="demo.ask">Ask</p>
+            <div class="demo-qs" role="group" aria-labelledby="demo-ask">
+              <button type="button" class="demo-q" data-q="find_conflicts" aria-pressed="true"><span data-i18n="demo.q1">Where do our systems disagree?</span><code>find_conflicts</code></button>
+              <button type="button" class="demo-q" data-q="what_changed" aria-pressed="false"><span data-i18n="demo.q2">What changed this week?</span><code>what_changed</code></button>
+              <button type="button" class="demo-q" data-q="get_entity_as_of" aria-pressed="false"><span data-i18n="demo.q3">What did the Helios portal look like on 1 November?</span><code>get_entity_as_of</code></button>
+            </div>
+          </div>
+
+          <div class="demo-out">
+            <p class="demo-call" id="demo-call"></p>
+            <div class="demo-result" id="demo-result" aria-live="polite"></div>
+            <details class="demo-raw">
+              <summary data-i18n="demo.raw">Show the raw tool output (JSON)</summary>
+              <pre id="demo-json" tabindex="0"></pre>
+            </details>
+            <p class="demo-foot" data-i18n="demo.foot">Sample data from a demo tenant, not your systems. Nothing on this page is live.</p>
+          </div>
+        </div>
+
+        <p class="demo-cta" data-reveal><a class="btn" href="https://app.dataknit.online/signup"><span data-i18n="demo.cta">Connect your own tools</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </section>
+
     <!-- SERVICES -->
     <section class="services light" id="services">
       <div class="wrap">
@@ -404,5 +444,7 @@ logged   yes (audit trail)</pre>
   <script src="vendor/lenis.min.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/demo.js"></script>
 </body>
 </html>
