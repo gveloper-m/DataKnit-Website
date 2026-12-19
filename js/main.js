@@ -206,25 +206,12 @@
 
     buildSceneMotion();
 
-    /* services: rule lines draw, rows rise */
-    var rows = gsap.utils.toArray('.svc');
-    gsap.set(rows.map(function (r) { return qa('.svc-line', r); }).reduce(function (a, b) { return a.concat(b); }, []), { scaleX: 0 });
-    gsap.set(rows, { autoAlpha: 0, y: 34 });
-    ScrollTrigger.batch(rows, {
-      start: 'top 90%', once: true,
-      onEnter: function (b) {
-        gsap.to(b, { autoAlpha: 1, y: 0, duration: .9, ease: 'power3.out', stagger: .08 });
-        gsap.to(b.reduce(function (a, r) { return a.concat(qa('.svc-line', r)); }, []), { scaleX: 1, duration: 1.3, ease: 'power3.inOut', stagger: .08 });
-      }
-    });
-
     /* platform: counters and cards */
     qa('[data-count]').forEach(function (el) {
       var end = +el.getAttribute('data-count'), o = { v: 0 };
       el.textContent = '0';
       gsap.to(o, { v: end, duration: 1.8, ease: 'power2.out', onUpdate: function () { el.textContent = Math.round(o.v); }, scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
     });
-    batchReveal('.offer', { y: 44, stagger: .14, start: 'top 88%' });
     batchReveal('.stat', { y: 28 });
     batchReveal('.pillar', { y: 36, inner: true, stagger: .04, start: 'top 90%' });
     batchReveal('.cap-copy', { y: 40, start: 'top 86%' });
@@ -254,17 +241,6 @@
       gsap.to('.deploy-bar i', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.deploy-pin', start: 'top top', end: function () { return '+=' + dist(); }, scrub: true, invalidateOnRefresh: true } });
     });
     mm.add('(max-width: 899px)', function () { batchReveal('.panel', { y: 36 }); });
-
-    /* process: the thread fills as you scroll */
-    var proc = q('.proc');
-    ScrollTrigger.create({
-      trigger: proc, start: 'top 62%', end: 'bottom 62%',
-      onUpdate: function (self) { proc.style.setProperty('--p', self.progress.toFixed(3)); }
-    });
-    qa('.proc-step').forEach(function (step) {
-      ScrollTrigger.create({ trigger: step, start: 'top 62%', toggleClass: { targets: step, className: 'on' } });
-    });
-    batchReveal('.proc-step > :not(.proc-dot)', { y: 26, stagger: .06, start: 'top 90%' });
 
     /* contact: threads draw in */
     gsap.from('.contact-art path', { strokeDashoffset: 1, duration: 2.6, stagger: .25, ease: 'power2.inOut', scrollTrigger: { trigger: '.contact', start: 'top 70%', once: true } });
